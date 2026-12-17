@@ -1,6 +1,6 @@
 #define DOCTEST_CONFIG_IMPLEMENT_WITH_MAIN
 #include "doctest.h"
-#include "../clsUtil.h"
+#include "../lib/clsUtil.h"
 
 TEST_CASE("Testing Encryption and Decryption") {
     string original = "1234";
